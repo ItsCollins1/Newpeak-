@@ -1,2 +1,0 @@
-# Newpeak-
-an investment aid
